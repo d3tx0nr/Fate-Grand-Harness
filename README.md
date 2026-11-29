@@ -41,29 +41,44 @@ decide (refilling AP, a story movie, a dialog it doesn't know), the agent is tol
 
 ## Running it
 
-You need Python 3.14 with [uv](https://docs.astral.sh/uv/), `adb` on your PATH with the device connected, and FGO
-NA on the device with the game's **skill confirmation turned on** (skill levels are read from that dialog).
+You need Python 3.14 with [uv](https://docs.astral.sh/uv/), `adb` on your PATH, and FGO NA on the device with the
+game's **skill confirmation turned on** (skill levels are read from that dialog).
 
 ```sh
+git clone https://github.com/d3tx0nr/Fate-Grand-Harness.git
+cd Fate-Grand-Harness
 uv sync
-uv run fgo-mcp engine       # keep this running while playing (--record saves every frame with what was read on it)
 ```
 
-Then add the MCP server to whatever MCP host you use (Claude Desktop, Claude Code, ...):
+Connect the device with adb first, the engine uses whatever device adb has (keep only one connected):
 
-```json
-{
-  "mcpServers": {
-    "fgo": { "command": "uv", "args": ["run", "--directory", "/path/to/fgo-mcp", "fgo-mcp", "mcp"] }
-  }
-}
+```sh
+adb connect <device-ip>:<port>   # wireless debugging; skip this over USB
+adb devices                      # the device should be listed as "device"
 ```
 
-Or use the little example agent in the repo:
+Terminal 1, start the engine and keep it running while playing:
+
+```sh
+uv run fgo-mcp engine            # --record saves every frame with what was read on it
+```
+
+Terminal 2, run the little example agent with a task:
 
 ```sh
 uv run fgo-mcp play "complete the next main story quest"         # local ollama model (qwen3.5:4b)
 uv run fgo-mcp play "complete the next main story quest" groq    # groq, needs GROQ_API_KEY in .env
+```
+
+Or, instead of terminal 2, add the MCP server to whatever MCP host you use (Claude Desktop, Claude Code, ...); the
+host starts it itself, the engine still has to be running:
+
+```json
+{
+  "mcpServers": {
+    "fgo": { "command": "uv", "args": ["run", "--directory", "/path/to/Fate-Grand-Harness", "fgo-mcp", "mcp"] }
+  }
+}
 ```
 
 Other commands: `fgo-mcp progress [chapter]` shows or sets which story chapter your account is on, and
