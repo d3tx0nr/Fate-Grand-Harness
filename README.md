@@ -1,6 +1,6 @@
-# fgo-mcp
+# Fate/Grand Harness
 
-Lets an LLM play **Fate/Grand Order (NA)** on an Android phone or tablet, through MCP.
+Lets an LLM play **Fate/Grand Order (NA)** on an Android phone or tablet.
 
 ## Why
 
