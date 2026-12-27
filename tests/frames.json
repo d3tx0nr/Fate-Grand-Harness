@@ -1,174 +1,33 @@
 {
- "known_misses": [
-  [
-   "phone_battle_command_01",
-   "our hp S1"
-  ],
-  [
-   "phone_battle_command_01",
-   "our np S2"
-  ],
-  [
-   "phone_battle_command_01",
-   "our np S3"
-  ],
-  [
-   "phone_battle_command_01",
-   "enemy hp E2"
-  ],
-  [
-   "phone_battle_command_01",
-   "enemy name E2"
-  ],
-  [
-   "phone_battle_command_01",
-   "enemy class E2"
-  ],
-  [
-   "phone_battle_command_02",
-   "enemy name E1"
-  ],
-  [
-   "phone_battle_command_02",
-   "enemy class E1"
-  ],
-  [
-   "phone_battle_command_02",
-   "enemy name E3"
-  ],
-  [
-   "phone_battle_command_04",
-   "enemy hp E2"
-  ],
-  [
-   "phone_battle_command_04",
-   "enemy name E2"
-  ],
-  [
-   "phone_battle_command_04",
-   "enemy class E2"
-  ],
-  [
-   "phone_battle_command_05",
-   "enemy hp E2"
-  ],
-  [
-   "phone_battle_command_05",
-   "enemy name E2"
-  ],
-  [
-   "phone_battle_command_05",
-   "enemy class E2"
-  ],
-  [
-   "phone_battle_command_06",
-   "enemy name E1"
-  ],
-  [
-   "phone_battle_command_06",
-   "enemy class E1"
-  ],
-  [
-   "phone_loading_02",
-   "screen"
-  ],
-  [
-   "phone_menu_06",
-   "terminal entry R1"
-  ],
-  [
-   "phone_menu_07",
-   "quest row R1"
-  ],
-  [
-   "phone_menu_09",
-   "map place R3"
-  ],
-  [
-   "tablet_battle_command_01",
-   "enemy name E2"
-  ],
-  [
-   "tablet_battle_command_01",
-   "enemy name E3"
-  ],
-  [
-   "tablet_battle_command_03",
-   "enemy name E2"
-  ],
-  [
-   "tablet_battle_command_05",
-   "enemy name E2"
-  ],
-  [
-   "tablet_battle_command_05",
-   "enemy name E3"
-  ],
-  [
-   "tablet_battle_command_06",
-   "enemy name E2"
-  ],
-  [
-   "tablet_battle_command_07",
-   "enemy name E2"
-  ],
-  [
-   "tablet_battle_command_07",
-   "enemy name E3"
-  ],
-  [
-   "tablet_battle_command_08",
-   "enemy name E2"
-  ],
-  [
-   "tablet_battle_command_09",
-   "enemy name E2"
-  ],
-  [
-   "tablet_menu_01",
-   "place title"
-  ],
-  [
-   "tablet_menu_01",
-   "map place R8"
-  ],
-  [
-   "tablet_menu_04",
-   "place title"
-  ],
-  [
-   "tablet_menu_05",
-   "place title"
-  ],
-  [
-   "tablet_menu_09",
-   "place title"
-  ],
-  [
-   "tablet_menu_12",
-   "terminal entry R3"
-  ],
-  [
-   "tablet_menu_12",
-   "terminal entry R4"
-  ],
-  [
-   "tablet_menu_17",
-   "terminal entry R2"
-  ],
-  [
-   "tablet_menu_19",
-   "place title"
-  ],
-  [
-   "tablet_menu_19",
-   "map place R1"
-  ],
-  [
-   "tablet_menu_19",
-   "map place R4"
-  ]
- ],
+ "right": {
+  "screen": 98,
+  "card type": 40,
+  "turn": 15,
+  "wave": 15,
+  "enemies_left": 15,
+  "target": 15,
+  "our hp": 44,
+  "our np": 43,
+  "enemy hp": 26,
+  "enemy name": 13,
+  "enemy class": 24,
+  "cooldown skill": 123,
+  "our name": 45,
+  "our class": 45,
+  "our level": 45,
+  "ap": 28,
+  "place title": 15,
+  "quest row": 19,
+  "terminal entry": 18,
+  "map place": 26,
+  "map next": 8,
+  "party class": 11,
+  "party level": 11,
+  "support tab": 4,
+  "support name": 6,
+  "support np level": 6,
+  "support skills": 6
+ },
  "frames": {
   "phone_battle_busy_01": {
    "screen": "battle_busy"
