@@ -1,0 +1,1885 @@
+{
+ "known_misses": [
+  [
+   "phone_battle_command_01",
+   "our hp S1"
+  ],
+  [
+   "phone_battle_command_01",
+   "our np S2"
+  ],
+  [
+   "phone_battle_command_01",
+   "our np S3"
+  ],
+  [
+   "phone_battle_command_01",
+   "enemy hp E2"
+  ],
+  [
+   "phone_battle_command_01",
+   "enemy name E2"
+  ],
+  [
+   "phone_battle_command_01",
+   "enemy class E2"
+  ],
+  [
+   "phone_battle_command_02",
+   "enemy name E1"
+  ],
+  [
+   "phone_battle_command_02",
+   "enemy class E1"
+  ],
+  [
+   "phone_battle_command_02",
+   "enemy name E3"
+  ],
+  [
+   "phone_battle_command_04",
+   "enemy hp E2"
+  ],
+  [
+   "phone_battle_command_04",
+   "enemy name E2"
+  ],
+  [
+   "phone_battle_command_04",
+   "enemy class E2"
+  ],
+  [
+   "phone_battle_command_05",
+   "enemy hp E2"
+  ],
+  [
+   "phone_battle_command_05",
+   "enemy name E2"
+  ],
+  [
+   "phone_battle_command_05",
+   "enemy class E2"
+  ],
+  [
+   "phone_battle_command_06",
+   "enemy name E1"
+  ],
+  [
+   "phone_battle_command_06",
+   "enemy class E1"
+  ],
+  [
+   "phone_loading_02",
+   "screen"
+  ],
+  [
+   "phone_menu_06",
+   "terminal entry R1"
+  ],
+  [
+   "phone_menu_07",
+   "quest row R1"
+  ],
+  [
+   "phone_menu_09",
+   "map place R3"
+  ],
+  [
+   "tablet_battle_command_01",
+   "enemy name E2"
+  ],
+  [
+   "tablet_battle_command_01",
+   "enemy name E3"
+  ],
+  [
+   "tablet_battle_command_03",
+   "enemy name E2"
+  ],
+  [
+   "tablet_battle_command_05",
+   "enemy name E2"
+  ],
+  [
+   "tablet_battle_command_05",
+   "enemy name E3"
+  ],
+  [
+   "tablet_battle_command_06",
+   "enemy name E2"
+  ],
+  [
+   "tablet_battle_command_07",
+   "enemy name E2"
+  ],
+  [
+   "tablet_battle_command_07",
+   "enemy name E3"
+  ],
+  [
+   "tablet_battle_command_08",
+   "enemy name E2"
+  ],
+  [
+   "tablet_battle_command_09",
+   "enemy name E2"
+  ],
+  [
+   "tablet_menu_01",
+   "place title"
+  ],
+  [
+   "tablet_menu_01",
+   "map place R8"
+  ],
+  [
+   "tablet_menu_04",
+   "place title"
+  ],
+  [
+   "tablet_menu_05",
+   "place title"
+  ],
+  [
+   "tablet_menu_09",
+   "place title"
+  ],
+  [
+   "tablet_menu_12",
+   "terminal entry R3"
+  ],
+  [
+   "tablet_menu_12",
+   "terminal entry R4"
+  ],
+  [
+   "tablet_menu_17",
+   "terminal entry R2"
+  ],
+  [
+   "tablet_menu_19",
+   "place title"
+  ],
+  [
+   "tablet_menu_19",
+   "map place R1"
+  ],
+  [
+   "tablet_menu_19",
+   "map place R4"
+  ]
+ ],
+ "frames": {
+  "phone_battle_busy_01": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_busy_02": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_busy_03": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_busy_04": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_busy_05": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_busy_06": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_busy_07": {
+   "screen": "battle_busy"
+  },
+  "phone_battle_cards_01": {
+   "screen": "battle_cards",
+   "cards": "QQQAQ"
+  },
+  "phone_battle_cards_02": {
+   "screen": "battle_cards",
+   "cards": "QBAQA"
+  },
+  "phone_battle_cards_03": {
+   "screen": "battle_cards"
+  },
+  "phone_battle_cards_04": {
+   "screen": "battle_cards"
+  },
+  "phone_battle_cards_05": {
+   "screen": "battle_cards",
+   "cards": "AAABA"
+  },
+  "phone_battle_command_01": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 2,
+    "wave": 1,
+    "enemies_left": 1,
+    "hp": [
+     9797,
+     13942,
+     6631
+    ],
+    "np": [
+     100,
+     13,
+     73
+    ],
+    "cooldowns": [
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      8,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Werewolf B",
+      "saber",
+      4000
+     ]
+    },
+    "target": 2,
+    "party": [
+     [
+      "Enkidu",
+      "lancer",
+      60
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      80
+     ],
+     [
+      "Jeanne",
+      "ruler",
+      20
+     ]
+    ]
+   }
+  },
+  "phone_battle_command_02": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 5,
+    "wave": 3,
+    "enemies_left": 3,
+    "hp": [
+     9797,
+     13497,
+     6580
+    ],
+    "np": [
+     25,
+     31,
+     98
+    ],
+    "cooldowns": [
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5,
+      6
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "enemies": {
+     "1": [
+      "Werewolf B",
+      "assassin",
+      5907
+     ],
+     "2": [
+      "Arm of Dawn",
+      "assassin",
+      5123
+     ],
+     "3": [
+      "Werewolf A",
+      "assassin",
+      5907
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Enkidu",
+      "lancer",
+      60
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      80
+     ],
+     [
+      "Jeanne",
+      "ruler",
+      20
+     ]
+    ]
+   }
+  },
+  "phone_battle_command_03": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 2,
+    "wave": 1,
+    "enemies_left": 1,
+    "hp": [
+     9797,
+     13942,
+     6631
+    ],
+    "np": [
+     100,
+     13,
+     73
+    ],
+    "cooldowns": [
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      8,
+      0
+     ],
+     [
+      0,
+      7
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Werewolf B",
+      "saber",
+      4000
+     ]
+    },
+    "target": 2,
+    "party": [
+     [
+      "Enkidu",
+      "lancer",
+      60
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      80
+     ],
+     [
+      "Jeanne",
+      "ruler",
+      20
+     ]
+    ]
+   }
+  },
+  "phone_battle_command_04": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 1,
+    "wave": 1,
+    "enemies_left": 2,
+    "hp": [
+     10357,
+     13942,
+     6784
+    ],
+    "np": [
+     90,
+     0,
+     50
+    ],
+    "cooldowns": [
+     [
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Werewolf B",
+      "saber",
+      4000
+     ],
+     "3": [
+      "Werewolf A",
+      "saber",
+      4000
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Enkidu",
+      "lancer",
+      60
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      80
+     ],
+     [
+      "Jeanne",
+      "ruler",
+      20
+     ]
+    ]
+   }
+  },
+  "phone_battle_command_05": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 1,
+    "wave": 1,
+    "enemies_left": 2,
+    "hp": [
+     10357,
+     13942,
+     6784
+    ],
+    "np": [
+     60,
+     0,
+     50
+    ],
+    "cooldowns": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Werewolf B",
+      "saber",
+      4000
+     ],
+     "3": [
+      "Werewolf A",
+      "saber",
+      4000
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Enkidu",
+      "lancer",
+      60
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      80
+     ],
+     [
+      "Jeanne",
+      "ruler",
+      20
+     ]
+    ]
+   }
+  },
+  "phone_battle_command_06": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 7,
+    "wave": 3,
+    "enemies_left": 1,
+    "hp": [
+     9409,
+     12563,
+     6580
+    ],
+    "np": [
+     66,
+     79,
+     162
+    ],
+    "cooldowns": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3,
+      4
+     ],
+     [
+      7,
+      2
+     ]
+    ],
+    "enemies": {
+     "1": [
+      "Werewolf B",
+      "assassin",
+      411
+     ]
+    },
+    "target": 1,
+    "party": [
+     [
+      "Enkidu",
+      "lancer",
+      60
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      80
+     ],
+     [
+      "Jeanne",
+      "ruler",
+      20
+     ]
+    ]
+   }
+  },
+  "phone_loading_01": {
+   "screen": "loading"
+  },
+  "phone_loading_02": {
+   "screen": "loading"
+  },
+  "phone_loading_03": {
+   "screen": "loading"
+  },
+  "phone_menu_01": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     165,
+     33
+    ]
+   }
+  },
+  "phone_menu_02": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     165,
+     33
+    ],
+    "title": "Daily Quests",
+    "quests": [
+     [
+      "Daily Ember Gathering <Saber/Rider> - Novice",
+      10
+     ],
+     [
+      "Daily Ember Gathering <Saber/Rider> - Intermediate",
+      20
+     ],
+     [
+      "Daily Ember Gathering <Saber/Rider> - Advanced",
+      30
+     ]
+    ]
+   }
+  },
+  "phone_menu_03": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     169,
+     33
+    ],
+    "entries": [
+     "Chaldea Gate",
+     "Orleans",
+     "Fuyuki"
+    ]
+   }
+  },
+  "phone_menu_04": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     165,
+     33
+    ],
+    "entries": [
+     "Orleans",
+     "Fuyuki",
+     "Main Interlude"
+    ]
+   }
+  },
+  "phone_menu_05": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     165,
+     33
+    ],
+    "title": "Orleans",
+    "quests": [
+     [
+      "One Thing After Another",
+      4
+     ]
+    ]
+   }
+  },
+  "phone_menu_06": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     165,
+     33
+    ],
+    "entries": [
+     "Chaldea Gate"
+    ]
+   }
+  },
+  "phone_menu_07": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     169,
+     33
+    ],
+    "title": "Orleans",
+    "quests": [
+     [
+      "One Thing After Another",
+      4
+     ]
+    ]
+   }
+  },
+  "phone_menu_08": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     169,
+     33
+    ],
+    "title": "Orleans",
+    "places": [
+     "Vaucouleurs",
+     "Domremy",
+     "La Charite",
+     "Jura"
+    ],
+    "next": true
+   }
+  },
+  "phone_menu_09": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     165,
+     33
+    ],
+    "title": "Fuyuki",
+    "places": [
+     "Mobile Coordinate No.0",
+     "Unknown Coordinates X-A",
+     "Unknown Coordinates X-C"
+    ]
+   }
+  },
+  "phone_menu_overlay_01": {
+   "screen": "menu_overlay"
+  },
+  "phone_party_01": {
+   "screen": "party",
+   "party": [
+    [
+     "lancer",
+     60
+    ],
+    [
+     "caster",
+     80
+    ],
+    [
+     "ruler",
+     20
+    ],
+    [
+     "shielder",
+     30
+    ],
+    [
+     "rider",
+     1
+    ]
+   ]
+  },
+  "phone_results_01": {
+   "screen": "results"
+  },
+  "phone_results_02": {
+   "screen": "results"
+  },
+  "phone_results_03": {
+   "screen": "results"
+  },
+  "phone_story_01": {
+   "screen": "story"
+  },
+  "phone_support_01": {
+   "screen": "support",
+   "support": {
+    "tab": "caster",
+    "rows": [
+     [
+      "Jeanne d'Arc",
+      3,
+      [
+       5,
+       4,
+       0
+      ]
+     ],
+     [
+      "Marie Antoinette",
+      2,
+      [
+       3,
+       3,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  "phone_support_02": {
+   "screen": "support",
+   "support": {
+    "tab": "archer",
+    "rows": [
+     [
+      "Super Orion",
+      1,
+      [
+       6,
+       6,
+       10
+      ]
+     ],
+     [
+      "Nikola Tesla",
+      1,
+      [
+       2,
+       2,
+       5
+      ]
+     ]
+    ]
+   }
+  },
+  "phone_title_01": {
+   "screen": "title"
+  },
+  "tablet_battle_busy_01": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_02": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_03": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_04": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_05": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_06": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_07": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_08": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_09": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_busy_10": {
+   "screen": "battle_busy"
+  },
+  "tablet_battle_cards_01": {
+   "screen": "battle_cards",
+   "cards": "BAABQ"
+  },
+  "tablet_battle_cards_02": {
+   "screen": "battle_cards",
+   "cards": "QAAAB"
+  },
+  "tablet_battle_cards_03": {
+   "screen": "battle_cards",
+   "cards": "QQBAA"
+  },
+  "tablet_battle_cards_04": {
+   "screen": "battle_cards",
+   "cards": "ABAQB"
+  },
+  "tablet_battle_cards_05": {
+   "screen": "battle_cards",
+   "cards": "BQAAA"
+  },
+  "tablet_battle_cards_06": {
+   "screen": "battle_cards"
+  },
+  "tablet_battle_cards_07": {
+   "screen": "battle_cards"
+  },
+  "tablet_battle_cards_08": {
+   "screen": "battle_cards"
+  },
+  "tablet_battle_cards_09": {
+   "screen": "battle_cards"
+  },
+  "tablet_battle_cards_10": {
+   "screen": "battle_cards"
+  },
+  "tablet_battle_cards_11": {
+   "screen": "battle_cards"
+  },
+  "tablet_battle_command_01": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 1,
+    "wave": 1,
+    "enemies_left": 2,
+    "hp": [
+     16638,
+     15406,
+     14319
+    ],
+    "np": [
+     70,
+     75,
+     50
+    ],
+    "cooldowns": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Grimoire B",
+      "caster",
+      12695
+     ],
+     "3": [
+      "Grimoire A",
+      "caster",
+      13088
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_02": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 5,
+    "wave": 2,
+    "enemies_left": 1,
+    "hp": [
+     13663,
+     15406,
+     16060
+    ],
+    "np": [
+     100,
+     47,
+     133
+    ],
+    "cooldowns": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0
+     ],
+     [
+      3,
+      3,
+      5
+     ]
+    ],
+    "enemies": {
+     "1": [
+      "Ifreeta",
+      "caster",
+      51835
+     ]
+    },
+    "target": 1,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_03": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 1,
+    "wave": 1,
+    "enemies_left": 2,
+    "hp": [
+     16638,
+     15406,
+     16060
+    ],
+    "np": [
+     70,
+     75,
+     12
+    ],
+    "cooldowns": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Lamia",
+      "caster",
+      12666
+     ],
+     "3": [
+      "Grimoire",
+      "caster",
+      13088
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_04": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 6,
+    "wave": 3,
+    "enemies_left": 2,
+    "hp": [
+     10964,
+     13246,
+     16060
+    ],
+    "np": [
+     120,
+     51,
+     21
+    ],
+    "cooldowns": [
+     [
+      6,
+      4,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Thomas Edison",
+      "caster",
+      81985
+     ],
+     "3": [
+      "Xuanzang Sanzang",
+      "caster",
+      101880
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_05": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 2,
+    "wave": 2,
+    "enemies_left": 3,
+    "hp": [
+     16638,
+     15406,
+     14319
+    ],
+    "np": [
+     30,
+     100,
+     100
+    ],
+    "cooldowns": [
+     [
+      4,
+      4,
+      0
+     ],
+     [
+      6,
+      4,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "1": [
+      "Ifreeta",
+      "caster",
+      60733
+     ],
+     "2": [
+      "Naga",
+      "caster",
+      23228
+     ],
+     "3": [
+      "Shadow Servant",
+      "caster",
+      61327
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Zhuge Liang",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_06": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 6,
+    "wave": 3,
+    "enemies_left": 2,
+    "hp": [
+     13663,
+     15406,
+     16060
+    ],
+    "np": [
+     0,
+     47,
+     133
+    ],
+    "cooldowns": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      2,
+      2,
+      4
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Sphinx",
+      "caster",
+      63283
+     ],
+     "3": [
+      "Xuanzang Sanzang",
+      "caster",
+      173257
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_07": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 3,
+    "wave": 2,
+    "enemies_left": 3,
+    "hp": [
+     13663,
+     15406,
+     16060
+    ],
+    "np": [
+     48,
+     100,
+     91
+    ],
+    "cooldowns": [
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ]
+    ],
+    "enemies": {
+     "1": [
+      "Ifreeta",
+      "caster",
+      60733
+     ],
+     "2": [
+      "Lamia",
+      "caster",
+      23421
+     ],
+     "3": [
+      "Shadow Servant",
+      "caster",
+      18071
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_08": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 3,
+    "wave": 2,
+    "enemies_left": 2,
+    "hp": [
+     16638,
+     15406,
+     16060
+    ],
+    "np": [
+     123,
+     0,
+     139
+    ],
+    "cooldowns": [
+     [
+      3,
+      2,
+      4
+     ],
+     [
+      4,
+      4,
+      4
+     ],
+     [
+      4,
+      3,
+      4
+     ]
+    ],
+    "enemies": {
+     "1": [
+      "Ifreeta",
+      "caster",
+      60733
+     ],
+     "2": [
+      "Shadow Servant B",
+      "caster",
+      53739
+     ]
+    },
+    "target": 2,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_09": {
+   "screen": "battle_command",
+   "battle": {
+    "turn": 7,
+    "wave": 3,
+    "enemies_left": 2,
+    "hp": [
+     13663,
+     15406,
+     16060
+    ],
+    "np": [
+     52,
+     67,
+     9
+    ],
+    "cooldowns": [
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      0
+     ],
+     [
+      1,
+      1,
+      3
+     ]
+    ],
+    "enemies": {
+     "2": [
+      "Sphinx",
+      "caster",
+      63283
+     ],
+     "3": [
+      "Xuanzang Sanzang",
+      "caster",
+      116799
+     ]
+    },
+    "target": 3,
+    "party": [
+     [
+      "Morgan",
+      "berserker",
+      113
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ],
+     [
+      "Altria",
+      "caster",
+      90
+     ]
+    ]
+   }
+  },
+  "tablet_battle_command_10": {
+   "screen": "battle_command"
+  },
+  "tablet_battle_command_11": {
+   "screen": "battle_command"
+  },
+  "tablet_loading_01": {
+   "screen": "loading"
+  },
+  "tablet_loading_02": {
+   "screen": "loading"
+  },
+  "tablet_menu_01": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     110,
+     138
+    ],
+    "title": "Avalon le Fae",
+    "places": [
+     "Northern Plains",
+     "Camelot",
+     "New Darlington",
+     "Giant Hole, West",
+     "Giant Hole, East",
+     "Manchester",
+     "Gloucester",
+     "Oxford",
+     "River of Tears"
+    ]
+   }
+  },
+  "tablet_menu_02": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     99,
+     138
+    ],
+    "entries": [
+     "Paper Moon",
+     "Ordeal Call",
+     "Nahui Mictlan"
+    ]
+   }
+  },
+  "tablet_menu_03": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     146,
+     138
+    ],
+    "title": "Ordeal Call",
+    "places": [
+     "Paper Moon",
+     "Anomalous Gravitational Field"
+    ],
+    "next": true
+   }
+  },
+  "tablet_menu_04": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Main Record 1",
+    "entries": [
+     "Orleans",
+     "Fuyuki"
+    ]
+   }
+  },
+  "tablet_menu_05": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     110,
+     138
+    ],
+    "title": "Rank Up Quest",
+    "quests": [
+     [
+      "Unlock at Stage 4 Ascension",
+      10
+     ],
+     [
+      "Rank Up Quest: Cu Chulainn",
+      20
+     ],
+     [
+      "Unlock at Stage 4 Ascension",
+      20
+     ]
+    ]
+   }
+  },
+  "tablet_menu_06": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Fuyuki",
+    "places": [
+     "Unknown Coordinates X-D"
+    ]
+   }
+  },
+  "tablet_menu_07": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     110,
+     138
+    ],
+    "title": "Shinjuku"
+   }
+  },
+  "tablet_menu_08": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     146,
+     138
+    ],
+    "title": "Ordeal Call"
+   }
+  },
+  "tablet_menu_09": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     110,
+     138
+    ],
+    "title": "Rank Up Quest",
+    "quests": [
+     [
+      "Unlock at Stage 4 Ascension",
+      21
+     ],
+     [
+      "Unlock at Stage 4 Ascension",
+      18
+     ],
+     [
+      "Unlock at Stage 4 Ascension",
+      20
+     ]
+    ]
+   }
+  },
+  "tablet_menu_10": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     146,
+     138
+    ],
+    "entries": [
+     "Chaldea Gate",
+     "Paper Moon",
+     "Ordeal Call"
+    ]
+   }
+  },
+  "tablet_menu_11": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Chaldea Gate",
+    "quests": [
+     [
+      "Mystic Code Quest: Chaldea Combat Uniform",
+      40
+     ],
+     [
+      "Mystic Code Quest: Mage's Association Uniform",
+      40
+     ],
+     [
+      "Mystic Code Quest: Atlas Institute Uniform",
+      40
+     ]
+    ]
+   }
+  },
+  "tablet_menu_12": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     146,
+     138
+    ],
+    "entries": [
+     "Nahui Mictlan",
+     "Avalon le Fae",
+     "Olympus",
+     "Atlantis"
+    ]
+   }
+  },
+  "tablet_menu_13": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Daily Quests",
+    "quests": [
+     [
+      "Daily Ember Gathering <Archer/Caster> - Novice",
+      10
+     ],
+     [
+      "Daily Ember Gathering <Archer/Caster> - Intermediate",
+      20
+     ],
+     [
+      "Daily Ember Gathering <Archer/Caster> - Advanced",
+      30
+     ]
+    ]
+   }
+  },
+  "tablet_menu_14": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Daily Quests",
+    "quests": [
+     [
+      "Daily Ember Gathering <Lancer/Assassin> - Expert",
+      40
+     ],
+     [
+      "Daily Ember Gathering <Lancer/Assassin> - Extreme",
+      40
+     ]
+    ]
+   }
+  },
+  "tablet_menu_15": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Chaldea Gate",
+    "quests": [
+     [
+      "A Lady Descends upon Fuyuki",
+      5
+     ]
+    ]
+   }
+  },
+  "tablet_menu_16": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Anastasia",
+    "places": [
+     "Base of the Great Tree",
+     "Yaga Moscow"
+    ]
+   }
+  },
+  "tablet_menu_17": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     146,
+     138
+    ],
+    "entries": [
+     "Avalon le Fae",
+     "Olympus",
+     "Atlantis"
+    ]
+   }
+  },
+  "tablet_menu_18": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     138,
+     138
+    ],
+    "title": "Orleans",
+    "places": [
+     "Paris",
+     "Orleans",
+     "La Charite"
+    ]
+   }
+  },
+  "tablet_menu_19": {
+   "screen": "menu",
+   "menu": {
+    "ap": [
+     110,
+     138
+    ],
+    "title": "Avalon le Fae",
+    "places": [
+     "Northern Plains",
+     "Camelot",
+     "New Darlington",
+     "Giant Hole, West",
+     "Giant Hole, East",
+     "Norwich"
+    ]
+   }
+  },
+  "tablet_menu_overlay_01": {
+   "screen": "menu_overlay"
+  },
+  "tablet_party_01": {
+   "screen": "party",
+   "party": [
+    [
+     "berserker",
+     113
+    ],
+    [
+     "caster",
+     90
+    ],
+    [
+     "caster",
+     90
+    ],
+    [
+     "assassin",
+     80
+    ],
+    [
+     "rider",
+     70
+    ],
+    [
+     "avenger",
+     90
+    ]
+   ]
+  },
+  "tablet_repeat_01": {
+   "screen": "repeat"
+  },
+  "tablet_results_01": {
+   "screen": "results"
+  },
+  "tablet_results_02": {
+   "screen": "results"
+  },
+  "tablet_support_01": {
+   "screen": "support",
+   "support": {
+    "tab": "caster",
+    "rows": [
+     [
+      "Altria Caster",
+      3,
+      [
+       10,
+       10,
+       10
+      ]
+     ],
+     [
+      "Altria Caster",
+      3,
+      [
+       7,
+       8,
+       4
+      ]
+     ]
+    ]
+   }
+  },
+  "tablet_support_02": {
+   "screen": "support",
+   "support": {
+    "tab": "caster",
+    "rows": []
+   }
+  }
+ }
+}
