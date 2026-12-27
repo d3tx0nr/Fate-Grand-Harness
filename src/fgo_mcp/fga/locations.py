@@ -218,11 +218,6 @@ class Locations:
         return self.cx((index - 7) * 50), 100
 
     @property
-    def menu_select_quest_click(self) -> Point:
-        """FGA: the uppermost quest of the list."""
-        return self.rx(-460 if self.wide else -270), 440
-
-    @property
     def menu_start_quest_click(self) -> Point:
         x, y = (-350, -160) if self.wide else (-160, -90)
         return self.rx(x), self.by(y)

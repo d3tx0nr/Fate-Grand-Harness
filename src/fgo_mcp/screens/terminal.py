@@ -17,6 +17,7 @@ PAN = {"right": (-700, 0), "left": (700, 0), "down": (0, -450), "up": (0, 450)}
 QUEST_OPENS = {"support", "party", "story", "battle_command", "battle_cards", "battle_busy"}
 QUEST_OPEN_WAIT_S = 8.0
 UNKNOWN_WAIT_S = 8.0     # a screen the engine cannot read for this long after opening a chapter is a movie
+LIST_TOP = 170           # the title bar covers a list above this
 KIND_NAMES = {"home": "Terminal home", "list": "quest list", "map": "chapter map"}
 
 def find_row(rows, number):
@@ -24,6 +25,18 @@ def find_row(rows, number):
         if r.row == number:
             return r
     return None
+
+def without_quests(entries, rows) -> list:
+    """the text of a quest row isnt a separate entry, and a quest title can name a chapter ("A Lady Descends upon Fuyuki")"""
+    kept = []
+    for e in entries:
+        far_from_rows = True
+        for r in rows:
+            if abs(e.tap[1] - r.tap[1]) <= 140:
+                far_from_rows = False
+        if far_from_rows:
+            kept.append(e)
+    return kept
 
 class Terminal(Screen):
     type = "menu"
@@ -86,17 +99,7 @@ class Terminal(Screen):
             entries = terminal.read_map_places(game)
         else:
             entries = terminal.read_entries(game)
-        if rows:
-            # the text of a quest row isnt a separate entry
-            kept = []
-            for e in entries:
-                far_from_rows = True
-                for r in rows:
-                    if abs(e.tap[1] - r.tap[1]) <= 140:
-                        far_from_rows = False
-                if far_from_rows:
-                    kept.append(e)
-            entries = kept
+        entries = without_quests(entries, rows)
         next_below = False
         if kind != "map" and entries and places.is_next_marker(entries[-1].text):
             # the NEXT marker at the bottom edge, its banner is just below what is on screen
@@ -278,6 +281,8 @@ class Terminal(Screen):
                     problems.append(f"row {number} is not listed; rows: {[r.row for r in session.quest_rows] or 'none'}")
             if pick and pick.locked:
                 problems.append(f"Q{number} is locked ({pick.locked})")
+            elif pick and pick.tap[1] < LIST_TOP:
+                problems.append(f"Q{number} is mostly scrolled off the top; scroll up first")
         elif action == "open":
             unknown_keys(args, {"name"}, problems)
             if self.match_entry(session.nav_entries, str(args.get("name", ""))) is None:
@@ -301,11 +306,7 @@ class Terminal(Screen):
             return self.go(eng, places.find(str(args["place"])))
         if action == "start":
             pick = find_row(eng.ctx.session.quest_rows, int(args["row"]))
-            if pick.row == 1:
-                # first row is where FGA taps
-                b.click(b.L.menu_select_quest_click, wait=2.5)
-            else:
-                b.click(pick.tap, wait=2.5)
+            b.click(pick.tap, wait=2.5)
             eng.glob["quest"] = pick.title
             emit("quest_selected", quest=vars(pick))
             opened = self.wait_for_quest(eng)
@@ -534,6 +535,9 @@ class Terminal(Screen):
                 self.left_list = True
                 return False
             entries = terminal.read_entries(eng.game)
+            if start_kind != "home":
+                # the home list has no quest rows
+                entries = without_quests(entries, quests.read_quests(eng.game))
             hit = self.match_entry(entries, info["banner"])
             if hit:
                 return self.tap_and_leave(eng, hit.tap)
