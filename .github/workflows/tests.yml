@@ -1,0 +1,24 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  reading:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      # servant data from atlas academy, only downloaded again when it changed
+      - uses: actions/cache@v6
+        with:
+          path: data/atlas
+          key: atlas-${{ hashFiles('src/fgo_mcp/data/atlas.py') }}
+      - run: uv sync --locked
+      - run: uv run pytest tests

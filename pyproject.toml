@@ -28,3 +28,8 @@ build-backend = "uv_build"
 
 [tool.uv]
 constraint-dependencies = ["opencv-python-headless<5.1"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
